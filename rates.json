@@ -1,18 +1,18 @@
 {
-  "version": "2026-11",
+  "version": "2026-12",
   "uvtValue": 52374,
   "uvtYear": 2026,
   "gmfRate": 0.004,
   "cdtRetention": 0.04,
-  "usuryPeriod": "Noviembre 2026",
-  "usuryResolution": "Res. SFC 1707/2026",
+  "usuryPeriod": "Diciembre 2026",
+  "usuryResolution": "Res. SFC 1908/2026",
   "usuryLimits": {
-    "consumo": 28.34,
-    "consumoBajoMonto": 71.82,
-    "productivoMayorMonto": 42.35,
-    "productivoRural": 33.87,
-    "productivoUrbano": 59.87,
-    "popularRural": 66.9,
-    "popularUrbano": 88.44
+    "consumo": 29.27,
+    "consumoBajoMonto": 73.19,
+    "productivoMayorMonto": 43.73,
+    "productivoRural": 40.2,
+    "productivoUrbano": 64.67,
+    "popularRural": 76.17,
+    "popularUrbano": 91.91
   }
 }
